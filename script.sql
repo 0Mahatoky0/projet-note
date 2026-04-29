@@ -7,6 +7,12 @@ create table if not exists semestre(
     libelle varchar(255) not null
 );
 
+create table if not exists user(
+    id_user int primary key auto_increment,
+    username varchar(255) not null,
+    password varchar(255) not null
+);
+
 create table if not exists matiere(
     id_matiere int primary key auto_increment,
     code_matiere varchar(255) not null,
